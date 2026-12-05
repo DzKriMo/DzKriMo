@@ -1,17 +1,17 @@
 {
   "meta": {
     "login": "DzKriMo",
-    "capturedAt": "2026-12-04T01:25:01.037Z",
+    "capturedAt": "2026-12-05T08:20:41.760Z",
     "source": "graphql"
   },
   "profile": {
     "name": "Th3Kr1M0",
     "followers": 7,
-    "publicRepos": 36,
+    "publicRepos": 37,
     "totalStars": 6
   },
   "contributions": {
-    "total": 143,
+    "total": 219,
     "days": [
       {
         "date": "2025-11-30",
@@ -2598,18 +2598,25 @@
       },
       {
         "date": "2026-12-04",
+        "count": 76,
+        "level": 4,
+        "col": 52,
+        "row": 5
+      },
+      {
+        "date": "2026-12-05",
         "count": 0,
         "level": 0,
         "col": 52,
-        "row": 5
+        "row": 6
       }
     ]
   },
   "streak": {
-    "current": 2,
+    "current": 3,
     "longest": 3,
     "longestEnd": "2026-03-07",
-    "lastActive": "2026-12-03"
+    "lastActive": "2026-12-04"
   },
   "languages": [
     {
@@ -2641,6 +2648,11 @@
       "name": "PHP",
       "count": 3,
       "color": "#4F5D95"
+    },
+    {
+      "name": "Rust",
+      "count": 1,
+      "color": "#dea584"
     },
     {
       "name": "Java",
@@ -2682,11 +2694,20 @@
       "url": "https://github.com/DzKriMo/Keraunos"
     },
     {
+      "name": "KRYPTON",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 0,
+      "pushedAt": "2026-12-04T21:56:09Z",
+      "description": "APPLICATION SECURITY WORKBENCH  Intercept. Investigate. Exploit. Understand.",
+      "url": "https://github.com/DzKriMo/KRYPTON"
+    },
+    {
       "name": "DzKriMo",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": 0,
-      "pushedAt": "2026-12-02T21:57:50Z",
+      "pushedAt": "2026-12-04T01:25:02Z",
       "description": "Config files for my GitHub profile.",
       "url": "https://github.com/DzKriMo/DzKriMo"
     },
@@ -2770,15 +2791,6 @@
       "pushedAt": "2026-03-31T00:17:59Z",
       "description": "Multi-Standard Downgrade Attack Detection System",
       "url": "https://github.com/DzKriMo/SENTINEL"
-    },
-    {
-      "name": "DevOpsGitLab",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 0,
-      "pushedAt": "2026-02-18T11:27:57Z",
-      "description": null,
-      "url": "https://github.com/DzKriMo/DevOpsGitLab"
     }
   ]
 }
