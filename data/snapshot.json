@@ -1,17 +1,17 @@
 {
   "meta": {
     "login": "DzKriMo",
-    "capturedAt": "2026-12-13T13:47:52.627Z",
+    "capturedAt": "2026-12-14T14:49:08.202Z",
     "source": "graphql"
   },
   "profile": {
     "name": "Th3Kr1M0",
-    "followers": 7,
-    "publicRepos": 37,
-    "totalStars": 7
+    "followers": 8,
+    "publicRepos": 38,
+    "totalStars": 8
   },
   "contributions": {
-    "total": 278,
+    "total": 281,
     "days": [
       {
         "date": "2025-12-14",
@@ -2563,18 +2563,25 @@
       },
       {
         "date": "2026-12-13",
+        "count": 3,
+        "level": 2,
+        "col": 52,
+        "row": 0
+      },
+      {
+        "date": "2026-12-14",
         "count": 0,
         "level": 0,
         "col": 52,
-        "row": 0
+        "row": 1
       }
     ]
   },
   "streak": {
-    "current": 0,
+    "current": 1,
     "longest": 3,
     "longestEnd": "2026-03-07",
-    "lastActive": "2026-12-11"
+    "lastActive": "2026-12-13"
   },
   "languages": [
     {
@@ -2583,14 +2590,14 @@
       "color": "#e34c26"
     },
     {
+      "name": "Python",
+      "count": 5,
+      "color": "#3572A5"
+    },
+    {
       "name": "JavaScript",
       "count": 5,
       "color": "#f1e05a"
-    },
-    {
-      "name": "Python",
-      "count": 4,
-      "color": "#3572A5"
     },
     {
       "name": "Kotlin",
@@ -2634,6 +2641,15 @@
       "url": "https://github.com/DzKriMo/Aegis"
     },
     {
+      "name": "PetroShield-OT-AI",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 1,
+      "pushedAt": "2026-12-13T17:48:16Z",
+      "description": "Passive AI-Powered Oil & Gas OT/ICS Threat Detection, SHAP Explainability, Cross-Layer Event Correlation & Interactive SOC Lab",
+      "url": "https://github.com/DzKriMo/PetroShield-OT-AI"
+    },
+    {
       "name": "KRYPTON",
       "language": "Rust",
       "languageColor": "#dea584",
@@ -2665,7 +2681,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": 0,
-      "pushedAt": "2026-12-12T15:01:58Z",
+      "pushedAt": "2026-12-13T13:47:53Z",
       "description": "Config files for my GitHub profile.",
       "url": "https://github.com/DzKriMo/DzKriMo"
     },
@@ -2740,15 +2756,6 @@
       "pushedAt": "2026-04-29T08:55:17Z",
       "description": null,
       "url": "https://github.com/DzKriMo/ArgoCD"
-    },
-    {
-      "name": "SENTINEL",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 0,
-      "pushedAt": "2026-03-31T00:17:59Z",
-      "description": "Multi-Standard Downgrade Attack Detection System",
-      "url": "https://github.com/DzKriMo/SENTINEL"
     }
   ]
 }
