@@ -117,7 +117,7 @@
     <text x="347" y="205" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#1f2328">DzKriMo</text>
     <text x="640" y="205" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8b949e">JavaScript</text>
     <text x="742" y="205" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8b949e">★ 0</text>
-    <text x="960" y="205" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8b949e">last push 2026-12-13</text>
+    <text x="960" y="205" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8b949e">last push 2026-12-14</text>
   </g>
   <g>
     <rect x="330" y="217" width="9" height="9" rx="1.5" fill="#b07219"/>
@@ -137,15 +137,15 @@
   <!-- emission signature: language mix bar -->
   <text x="330" y="272" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="bold" letter-spacing="2" fill="#1f2328">EMISSION SIGNATURE</text>
   <g>
-    <rect x="330.0" y="286" width="203.8" height="10" fill="#e34c26"/><rect x="533.8" y="286" width="92.6" height="10" fill="#3572A5"/><rect x="626.5" y="286" width="92.6" height="10" fill="#f1e05a"/><rect x="719.1" y="286" width="74.1" height="10" fill="#A97BFF"/><rect x="793.2" y="286" width="55.6" height="10" fill="#3178c6"/><rect x="848.8" y="286" width="55.6" height="10" fill="#4F5D95"/><rect x="904.4" y="286" width="18.5" height="10" fill="#dea584"/><rect x="922.9" y="286" width="18.5" height="10" fill="#b07219"/><rect x="941.5" y="286" width="18.5" height="10" fill="#f7523f"/>
+    <rect x="330.0" y="286" width="203.8" height="10" fill="#e34c26"/><rect x="533.8" y="286" width="92.6" height="10" fill="#f1e05a"/><rect x="626.5" y="286" width="92.6" height="10" fill="#3572A5"/><rect x="719.1" y="286" width="74.1" height="10" fill="#A97BFF"/><rect x="793.2" y="286" width="55.6" height="10" fill="#3178c6"/><rect x="848.8" y="286" width="55.6" height="10" fill="#4F5D95"/><rect x="904.4" y="286" width="18.5" height="10" fill="#dea584"/><rect x="922.9" y="286" width="18.5" height="10" fill="#b07219"/><rect x="941.5" y="286" width="18.5" height="10" fill="#f7523f"/>
   </g>
   <g>
     <circle cx="330" cy="306" r="4" fill="#e34c26"/>
     <text x="339" y="310" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#57606a">HTML 32%</text>
-    <circle cx="490" cy="306" r="4" fill="#3572A5"/>
-    <text x="499" y="310" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#57606a">Python 15%</text>
-    <circle cx="650" cy="306" r="4" fill="#f1e05a"/>
-    <text x="659" y="310" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#57606a">JavaScript 15%</text>
+    <circle cx="490" cy="306" r="4" fill="#f1e05a"/>
+    <text x="499" y="310" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#57606a">JavaScript 15%</text>
+    <circle cx="650" cy="306" r="4" fill="#3572A5"/>
+    <text x="659" y="310" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#57606a">Python 15%</text>
     <circle cx="810" cy="306" r="4" fill="#A97BFF"/>
     <text x="819" y="310" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#57606a">Kotlin 12%</text>
     <circle cx="330" cy="322" r="4" fill="#3178c6"/>

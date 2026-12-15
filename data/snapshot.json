@@ -1,7 +1,7 @@
 {
   "meta": {
     "login": "DzKriMo",
-    "capturedAt": "2026-12-14T14:49:08.202Z",
+    "capturedAt": "2026-12-15T19:48:18.509Z",
     "source": "graphql"
   },
   "profile": {
@@ -2574,11 +2574,18 @@
         "level": 0,
         "col": 52,
         "row": 1
+      },
+      {
+        "date": "2026-12-15",
+        "count": 0,
+        "level": 0,
+        "col": 52,
+        "row": 2
       }
     ]
   },
   "streak": {
-    "current": 1,
+    "current": 0,
     "longest": 3,
     "longestEnd": "2026-03-07",
     "lastActive": "2026-12-13"
@@ -2590,14 +2597,14 @@
       "color": "#e34c26"
     },
     {
-      "name": "Python",
-      "count": 5,
-      "color": "#3572A5"
-    },
-    {
       "name": "JavaScript",
       "count": 5,
       "color": "#f1e05a"
+    },
+    {
+      "name": "Python",
+      "count": 5,
+      "color": "#3572A5"
     },
     {
       "name": "Kotlin",
@@ -2681,7 +2688,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": 0,
-      "pushedAt": "2026-12-13T13:47:53Z",
+      "pushedAt": "2026-12-14T14:49:09Z",
       "description": "Config files for my GitHub profile.",
       "url": "https://github.com/DzKriMo/DzKriMo"
     },
