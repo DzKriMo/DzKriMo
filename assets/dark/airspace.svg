@@ -6,7 +6,7 @@
       <stop offset="0" stop-color="#04070d"/>
       <stop offset="1" stop-color="#0b1424"/>
     </linearGradient>
-    <linearGradient id="trail" gradientUnits="userSpaceOnUse" x1="-50" y1="0" x2="-96" y2="0">
+    <linearGradient id="trail" gradientUnits="userSpaceOnUse" x1="-50" y1="0" x2="-204" y2="0">
       <stop offset="0" stop-color="#cfe6ff" stop-opacity="0.8"/>
       <stop offset="1" stop-color="#cfe6ff" stop-opacity="0"/>
     </linearGradient>
@@ -41,9 +41,9 @@
 
   <!-- HUD -->
   <text x="40" y="36" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="bold" letter-spacing="3" fill="#6fd2ff">DZ-KRI // FLIGHT OPS</text>
-  <text x="960" y="36" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5c6a7d">RWY 09L · NIGHT OPS · SQUAWK 0038</text>
+  <text x="960" y="36" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5c6a7d">RWY 09L · NIGHT OPS · SQUAWK 0039</text>
   <text x="40" y="58" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1" fill="#9aa7b8">CALLSIGN TH3KR1M0 · TH3KR1M0 · 8 STARS ON THE FENCE</text>
-  <text x="960" y="58" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1" fill="#9aa7b8">SORTIES 281/12MO · BEST STREAK 3D · HANGARS 38</text>
+  <text x="960" y="58" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1" fill="#9aa7b8">SORTIES 316/12MO · BEST STREAK 6D · HANGARS 39</text>
   <line x1="40" y1="70" x2="960" y2="70" stroke="#1c2536" stroke-width="1"/>
 
   <!-- control tower -->
@@ -413,9 +413,10 @@
   <rect x="777" y="228" width="11" height="11" rx="2" fill="#141a26"/>
   <rect x="777" y="243" width="11" height="11" rx="2" fill="#141a26"/>
   <rect x="777" y="258" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="792" y="168" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="792" y="183" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="792" y="198" width="11" height="11" rx="2" fill="#141a26"/>
+  <rect x="792" y="168" width="11" height="11" rx="2" fill="#006d32"/>
+  <rect x="792" y="183" width="11" height="11" rx="2" fill="#26a641" filter="url(#glow)" opacity="0.45"/>
+  <rect x="792" y="183" width="11" height="11" rx="2" fill="#26a641"/>
+  <rect x="792" y="198" width="11" height="11" rx="2" fill="#0e4429"/>
   <rect x="792" y="213" width="11" height="11" rx="2" fill="#141a26"/>
   <rect x="792" y="228" width="11" height="11" rx="2" fill="#141a26"/>
   <rect x="792" y="243" width="11" height="11" rx="2" fill="#141a26"/>
@@ -430,9 +431,10 @@
   <rect x="822" y="168" width="11" height="11" rx="2" fill="#141a26"/>
   <rect x="822" y="183" width="11" height="11" rx="2" fill="#141a26"/>
   <rect x="822" y="198" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="822" y="213" width="11" height="11" rx="2" fill="#006d32"/>
+  <rect x="822" y="213" width="11" height="11" rx="2" fill="#26a641" filter="url(#glow)" opacity="0.45"/>
+  <rect x="822" y="213" width="11" height="11" rx="2" fill="#26a641"/>
   <rect x="822" y="228" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="822" y="243" width="11" height="11" rx="2" fill="#141a26"/>
+  <rect x="822" y="243" width="11" height="11" rx="2" fill="#0e4429"/>
   <rect x="822" y="258" width="11" height="11" rx="2" fill="#141a26"/>
   <rect x="837" y="168" width="11" height="11" rx="2" fill="#141a26"/>
   <rect x="837" y="183" width="11" height="11" rx="2" fill="#141a26"/>
@@ -453,12 +455,14 @@
   <rect x="852" y="258" width="11" height="11" rx="2" fill="#141a26"/>
   <rect x="867" y="168" width="11" height="11" rx="2" fill="#006d32"/>
   <rect x="867" y="183" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="867" y="198" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="867" y="213" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="867" y="228" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="867" y="243" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="867" y="258" width="11" height="11" rx="2" fill="#141a26"/>
-  <rect x="882" y="168" width="11" height="11" rx="2" fill="#141a26"/>
+  <rect x="867" y="198" width="11" height="11" rx="2" fill="#0e4429"/>
+  <rect x="867" y="213" width="11" height="11" rx="2" fill="#0e4429"/>
+  <rect x="867" y="228" width="11" height="11" rx="2" fill="#006d32"/>
+  <rect x="867" y="243" width="11" height="11" rx="2" fill="#0e4429"/>
+  <rect x="867" y="258" width="11" height="11" rx="2" fill="#26a641" filter="url(#glow)" opacity="0.45"/>
+  <rect x="867" y="258" width="11" height="11" rx="2" fill="#26a641"/>
+  <rect x="882" y="168" width="11" height="11" rx="2" fill="#006d32"/>
+  <rect x="882" y="183" width="11" height="11" rx="2" fill="#141a26"/>
 
   <!-- in-strip caption + level legend -->
   <text x="100" y="281" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1" fill="#5c6a7d">53 WEEKS · EVERY LIT CELL IS A SORTIE</text>
@@ -473,16 +477,19 @@
   <g transform="translate(0,112)">
     <g>
       <animateTransform attributeName="transform" type="translate" from="-160 0" to="1160 0" dur="8s" repeatCount="indefinite"/>
-      <g transform="scale(1.025)">
-        <rect x="-96" y="-2.6" width="46" height="1.5" fill="url(#trail)"/>
-        <rect x="-96" y="1.1" width="46" height="1.5" fill="url(#trail)"/>
+      <g transform="scale(1.053)">
+        <rect x="-204" y="-2.6" width="154" height="1.5" fill="url(#trail)"/>
+        <rect x="-204" y="1.1" width="154" height="1.5" fill="url(#trail)"/>
         
+        <circle cx="-49" cy="0" r="5" fill="#ff9f43">
+          <animate attributeName="opacity" values="0.75;0.3;0.75" dur="0.4s" repeatCount="indefinite"/>
+        </circle>
         <path d="M8,1 L-24,10 L-16,11.5 L16,4 Z" fill="#26354d"/>
         <path d="M46,0 L28,-4.5 L-20,-5.5 L-44,-3 L-44,3 L-20,6 L28,4.5 Z" fill="#3d4f6b" stroke="#0a0e14" stroke-width="0.6"/>
         <path d="M-30,-5 L-37,-16 L-45,-16 L-43,-3 Z" fill="#31415c"/>
         <path d="M-27,1 L-50,10 L-45,12 L-26,6 Z" fill="#26354d"/>
         <path d="M31,-4.5 Q24,-10 13,-7.5 L18,-4.5 Z" fill="#9fd8ff"/>
-        <rect x="-20" y="-1.2" width="9" height="2.6" fill="#e34c26"/><rect x="-8" y="-1.2" width="9" height="2.6" fill="#f1e05a"/><rect x="4" y="-1.2" width="9" height="2.6" fill="#3572A5"/>
+        <rect x="-20" y="-1.2" width="9" height="2.6" fill="#e34c26"/><rect x="-8" y="-1.2" width="9" height="2.6" fill="#3572A5"/><rect x="4" y="-1.2" width="9" height="2.6" fill="#f1e05a"/>
         <rect x="-46.5" y="-2" width="4" height="4" rx="1.4" fill="#0a0e14" stroke="#6fd2ff" stroke-width="0.7"/>
         <circle cx="-44" cy="-16" r="2" fill="#ffffff">
           <animate attributeName="opacity" values="1;0;0;1" dur="1.2s" repeatCount="indefinite"/>
@@ -549,5 +556,5 @@
 
   <!-- footer -->
   <text x="84" y="408" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1" fill="#5c6a7d">EVERY LIGHT IS A SORTIE · REDRAWN NIGHTLY FROM LIVE GITHUB DATA</text>
-  <text x="916" y="408" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1" fill="#5c6a7d">SRC GITHUB API · NO SERVERS · LAST SORTIE 13 DEC 26</text>
+  <text x="916" y="408" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1" fill="#5c6a7d">SRC GITHUB API · NO SERVERS · LAST SORTIE 20 DEC 26</text>
 </svg>
