@@ -1,17 +1,17 @@
 {
   "meta": {
     "login": "DzKriMo",
-    "capturedAt": "2026-12-22T06:58:39.701Z",
+    "capturedAt": "2026-12-23T06:27:46.935Z",
     "source": "graphql"
   },
   "profile": {
     "name": "Th3Kr1M0",
     "followers": 8,
-    "publicRepos": 39,
+    "publicRepos": 40,
     "totalStars": 8
   },
   "contributions": {
-    "total": 317,
+    "total": 398,
     "days": [
       {
         "date": "2025-12-21",
@@ -2577,18 +2577,25 @@
       },
       {
         "date": "2026-12-22",
-        "count": 0,
-        "level": 0,
+        "count": 69,
+        "level": 4,
         "col": 52,
         "row": 2
+      },
+      {
+        "date": "2026-12-23",
+        "count": 12,
+        "level": 4,
+        "col": 52,
+        "row": 3
       }
     ]
   },
   "streak": {
-    "current": 7,
-    "longest": 7,
-    "longestEnd": "2026-12-21",
-    "lastActive": "2026-12-21"
+    "current": 9,
+    "longest": 9,
+    "longestEnd": "2026-12-23",
+    "lastActive": "2026-12-23"
   },
   "languages": [
     {
@@ -2598,7 +2605,7 @@
     },
     {
       "name": "Python",
-      "count": 6,
+      "count": 7,
       "color": "#3572A5"
     },
     {
@@ -2684,6 +2691,24 @@
       "url": "https://github.com/DzKriMo/Keraunos"
     },
     {
+      "name": "Mnemotrap",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 0,
+      "pushedAt": "2026-12-23T01:14:35Z",
+      "description": "The better an AI attacker remembers, the faster it walks into our trap.",
+      "url": "https://github.com/DzKriMo/Mnemotrap"
+    },
+    {
+      "name": "DzKriMo",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 0,
+      "pushedAt": "2026-12-22T06:58:41Z",
+      "description": "Config files for my GitHub profile.",
+      "url": "https://github.com/DzKriMo/DzKriMo"
+    },
+    {
       "name": "ADR",
       "language": "Python",
       "languageColor": "#3572A5",
@@ -2691,15 +2716,6 @@
       "pushedAt": "2026-12-21T18:34:58Z",
       "description": null,
       "url": "https://github.com/DzKriMo/ADR"
-    },
-    {
-      "name": "DzKriMo",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 0,
-      "pushedAt": "2026-12-21T06:10:38Z",
-      "description": "Config files for my GitHub profile.",
-      "url": "https://github.com/DzKriMo/DzKriMo"
     },
     {
       "name": "Veyltrace-X",
@@ -2754,15 +2770,6 @@
       "pushedAt": "2026-05-03T14:07:42Z",
       "description": null,
       "url": "https://github.com/DzKriMo/Hak-T9ra-3ysh-Wldi"
-    },
-    {
-      "name": "nginx-demo",
-      "language": null,
-      "languageColor": "#8b949e",
-      "stars": 0,
-      "pushedAt": "2026-04-29T09:55:36Z",
-      "description": null,
-      "url": "https://github.com/DzKriMo/nginx-demo"
     }
   ]
 }
